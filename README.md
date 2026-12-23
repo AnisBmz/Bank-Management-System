@@ -67,13 +67,13 @@ Bank-System/
 │   ├── Global.h
 │   └── main.cpp
 │
-├── Project 9, Bank System OOP/
-│   ├── Project 9, Bank System OOP.vcxproj
-│   ├── Project 9, Bank System OOP.vcxproj.filters
-│   ├── Project 9, Bank System OOP.rc
+├── Bank Management System/
+│   ├── Bank Management System.vcxproj
+│   ├── Bank Management System.vcxproj.filters
+│   ├── Bank Management System.rc
 │   └── resource.h
 │
-├── Project 9, Bank System OOP.sln
+├── Bank Management System.sln
 ├── .gitignore
 └── README.md
 ```
@@ -103,7 +103,7 @@ Bank-System/
 
 2. **Open the solution file in Visual Studio:**
 
-   `Project 9, Bank System OOP.sln`
+   `Bank Management System.sln`
 
 3. **Select the build configuration:**
 

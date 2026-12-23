@@ -51,9 +51,6 @@ Thumbs.db
 # Local application data
 data/
 
-# Backup directory
-/Project 9, Bank System OOP Backup/
-
 # Temporary project files
 **/0
 *.aps

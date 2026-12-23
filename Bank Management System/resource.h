@@ -1,6 +1,6 @@
 //{{NO_DEPENDENCIES}}
 // Microsoft Visual C++ generated include file.
-// Used by Project 9, Bank System OOP.rc
+// Used by Bank Management System.rc
 
 // Next default values for new objects
 // 
@@ -12,3 +12,4 @@
 #define _APS_NEXT_SYMED_VALUE           101
 #endif
 #endif
+

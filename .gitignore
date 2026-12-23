@@ -1,37 +1,59 @@
-# تجاهل الملفات التنفيذية
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+out/build/
+build/
+
+# Compiled files
 *.exe
 *.dll
-*.so
-
-# تجاهل ملفات الكائنات
 *.obj
 *.o
-
-# تجاهل ملفات الإعدادات المؤقتة
+*.pdb
+*.ilk
+*.idb
+*.lib
+*.exp
+*.recipe
 *.log
-*.tmp
 
-# تجاهل مجلدات البناء والإخراج
-/bin/
-/build/
-/debug/
-/Release/
-
-# تجاهل ملفات Visual Studio
-*.vcxproj.user
-*.suo
-*.ncb
-*.sdf
-*.opensdf
-*.db
-.vs/
-
-# تجاهل ملفات Code::Blocks
-*.layout
-*.depend
-
-# تجاهل ملفات CMake المؤقتة
+# CMake generated files
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
+CTestTestfile.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Local application data
+data/
+
+# Backup directory
+/Project 9, Bank System OOP Backup/
+
+# Temporary project files
+**/0
+*.aps

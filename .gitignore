@@ -48,9 +48,6 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Local application data
-data/
-
 # Temporary project files
 **/0
 *.aps
